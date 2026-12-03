@@ -12,3 +12,4 @@ Values in this repo are for testing **ONLY**
 | --- | --- | --- |
 | https://trustvc.github.io/did/credentials/statuslist/1 | Revocation | Index 5 - 9 are marked as True |
 | https://did.trustvc.io/credentials/statuslist/1 | Revocation | Index 5 - 9 are marked as True |
+| https://trustvc.github.io/did/credentials/statuslist/3 | Revocation | Index 20 is marked as True. BitstringStatusListCredential with a multibase (`u`-prefixed) `encodedList`, signed by `did:key:zDnaeuKYiU3ZPUXG37CdZuqqFKMNWCT1BzAJ2SxGnwcyeZX7q` |
